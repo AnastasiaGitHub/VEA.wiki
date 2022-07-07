@@ -10,13 +10,13 @@ Andere Ideen:
 
 Gehört nicht ins Exposé, teil der Diskussion zum Projekt
 Mögliche Skalierung, je nach Arbeitsaufwand und Fortschritt:
-*Schildkröte bewegt sich  in Abhängigkeit des Projektergebnisses von 3D-DMS, noch nicht klar ob die Schildkröte sich bewegen kann
-*Hintergrund bewegt sich, es entsteht der Eindruck man bewegt sich fort
-*Einbauen von Hintergrundelementen (Vögel, Dinos)
+* Schildkröte bewegt sich  in Abhängigkeit des Projektergebnisses von 3D-DMS, noch nicht klar ob die Schildkröte sich bewegen kann
+* Hintergrund bewegt sich, es entsteht der Eindruck man bewegt sich fort
+* Einbauen von Hintergrundelementen (Vögel, Dinos)
  
 
 Weitere Fragen:
-*Welche Tools benutzt man dafür?
+* Welche Tools benutzt man dafür?
 * Greenscreen: OBS Studio https://www.youtube.com/watch?v=07Vg6kmFrzA , mit Kamera filmen und in DaVinci einfügen (da Greenscreen rausschneiden) 
 * Hintergrund: statisch Photoshop https://www.youtube.com/watch?v=PX5bj9aPrqI , Premiere https://www.youtube.com/watch?v=0sdmKf2_riM 
 * Keyframine Premiere https://www.youtube.com/watch?v=n9eVnr2grWQ
