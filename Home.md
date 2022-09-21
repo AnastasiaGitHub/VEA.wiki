@@ -41,8 +41,8 @@ Welcome to the VEA wiki!
 * 01.10-07.10: Dokumentation schreiben
 
 ### Links:
-Testvideo 1: https://f.io/jVylOc0S
-Matte Paintings: https://drive.google.com/drive/folders/1-V-4VPNZloohPVie25gyJHpAfcTbzS7B
+* Testvideo 1: https://f.io/jVylOc0S
+* Matte Paintings: https://drive.google.com/drive/folders/1-V-4VPNZloohPVie25gyJHpAfcTbzS7B
 
 
 
