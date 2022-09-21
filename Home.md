@@ -32,9 +32,8 @@ Welcome to the VEA wiki!
 * 21.07: Erstes Treffen, Hintergrundbilder und Projektinfos
 * 08.09-15.09: Einzelarbeit an Hintergrund und Modell 
 * 15.09: Treffen, Abstimmung, Zusammenführung Hintergrund und Modell
-* 17.09: Testen der Schildkröten Konstruktion für Greenscreen
-* 19.09: Feedback einholen
-* 19-23.09: Feedback umsetzen
+* 21.09: Feedback einholen
+* 21-23.09: Feedback umsetzen
 * 23.09: Greenscreen Aufnahmen
 * 24.09: Treffen, einbindung Greenscreen in Video, evtl Ton
 * 26-30.09: Puffer/Restarbeiten
