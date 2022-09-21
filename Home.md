@@ -42,6 +42,7 @@ Diskussion der Ergebnisse und Quellen
 * 01.10-07.10: Dokumentation schreiben
 
 ### Links:
-https://drive.google.com/drive/folders/1q2TkzApnXA_umdB8-XWYQmjuOpMEQtpw
+Testvideos: https://f.io/jADLOajL
+
 
 
