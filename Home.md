@@ -20,10 +20,13 @@ Welcome to the VEA wiki!
 * Konstruktion erstellen die der Schildkröte entspricht um den Greenscreen zu nutzen
 * Greenscreen-Aufnahmen drehen, min. 2 Stück
 * Greenscreen Aufnahme in Szene einfügen
+* Motion Tracking: Person beim Hochgehen der Schildkröte, Schildkröte schwimmt durchs Bild
 * Sound raussuchen
 
 ### Extras:
-* Wasserbewegung im Wasserfall
+* Wasserfall
+* Wasserbewegung
+* Wolken
 * Vögel durchfliegen lassen
 * Schildkröte animieren 
 
@@ -35,7 +38,7 @@ Welcome to the VEA wiki!
 * 21.09: Feedback einholen
 * 21-23.09: Feedback umsetzen
 * 23.09: Greenscreen Aufnahmen
-* 24.09: Treffen, einbindung Greenscreen in Video, evtl Ton
+* 24.09: Treffen, Einbindung Greenscreen in Video, evtl Ton
 * 26-30.09: Puffer/Restarbeiten
 * 01.10-07.10: Dokumentation schreiben
 
